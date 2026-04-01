@@ -1,0 +1,46 @@
+name: chembl_mtl
+channels:
+  - pytorch
+  - pyg
+  - nvidia
+  - conda-forge
+dependencies:
+  - cuda-cudart=12.1
+  - cuda-cudart_linux-64=12.1
+  - cuda-cupti=12.1
+  - cuda-libraries=12.1
+  - cuda-nvrtc=12.1
+  - cuda-nvtx=12.1
+  - cuda-opencl=12.1
+  - cuda-runtime=12.1
+  - cuda-version=12.1
+  - mysql-common=8.0
+  - mysql-libs=8.0
+  - numpy=1.26
+  - openssl=3.3
+  - pandas=2.2.1
+  - psycopg2=2.9.9
+  - pyg=2.5.0=py311_torch_2.2.0_cu121
+  - pytorch=2.2.1
+  - pytorch-cuda=12.1
+  - pytorch-mutex=1.0=cuda
+  - rdkit=2023.09.5
+  - scikit-learn=1.4
+  - scikit-posthocs=0.9
+  - scipy=1.12
+  - sqlalchemy=2.0
+  - sqlparse=0.4
+  - statsmodels=0.14
+  - ipykernel=6.29
+  - ipython-sql=0.3
+  - ipython-sql=0.3
+  - libsqlite=3.45
+  - jupysql
+  - sqlalchemy=2.0
+  - sqlparse=0.4
+  - pingouin #for plotting only
+  - pip
+  - pip:
+      - git+https://github.com/rinikerlab/DASH-tree.git 
+variables:
+  CUBLAS_WORKSPACE_CONFIG: :16:8

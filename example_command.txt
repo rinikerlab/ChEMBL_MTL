@@ -1,0 +1,2 @@
+python 002A_Run_GNNs_script.py --target CHEMBL228 --data_type IC50 --test_set_assay_id CHEMBL995198
+python 002B_Run_RFs_script.py --target CHEMBL228 --data_type IC50 --test_set_assay_id CHEMBL995198

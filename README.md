@@ -10,7 +10,7 @@ Note that the example scripts write out to results to undescriptive filenames (s
 The aggregated results CSVs (as used in `003_Analysis.ipynb`) were created by aggregating statistics as written to `stats.pkl`.
 To obtain these dataframes, one can run the models over all the provided data sets and aggregate the performance metrics into CSVs. 
 
-The datasets used to train and evaluate the models are available on the ETH Research Collection (https://doi.org/10.3929/ethz-c-000798140) as CSVs and PyTorch graphs. 
+The datasets used to train and evaluate the models are available on the ETH Research Collection (https://doi.org/10.3929/ethz-c-000801800) as CSVs and PyTorch graphs. 
 
 ## Directories
 - src: scripts to support running of the models and visualization of the performance results
